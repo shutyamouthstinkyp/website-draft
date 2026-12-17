@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unofficial draft: Metrodora website design</title>
+<meta name="description" content="An unofficial design draft. Metrodora is an AI-native EMR built individually for each private practice. The company’s own website is metrodora.ai.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f4ede0">
+<meta property="og:title" content="Unofficial draft: Metrodora website design">
+<meta property="og:description" content="An unofficial design draft. Metrodora is an AI-native EMR built individually for each private practice. The company’s own website is metrodora.ai.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://shutyamouthstinkyp.github.io/website-draft/art/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f4ede0'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%236e2a3c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Italiana&family=Newsreader:opsz,wght@6..72,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>{ const c = document.documentElement.classList; c.add('js'); if (!location.hash && !scrollY && matchMedia('(prefers-reduced-motion: no-preference)').matches) c.add('intro'); }</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="wordmark" href="#main">Metrodora</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#start">Implementation</a>
+    <a href="#security">Security</a>
+    <a href="#payments">Payments</a>
+    <a href="#pricing">Pricing</a>
+  </nav>
+  <a class="btn" href="https://metrodora.ai/book">Book a call</a>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="title">
+  <div class="hands"><img src="art/hands.webp" width="1536" height="1024" fetchpriority="high" alt="A hand drawn in garnet circuit dots reaches toward an engraved human hand"></div>
+  <div class="head">
+    <p class="mark">Metrodora</p>
+    <p class="tag">Graceful automation</p>
+  </div>
+  <a class="touch" href="#approve" aria-label="See how approval works"></a>
+  <div class="say">
+    <h1 id="title"><span>One practice.</span> <span>One system.</span> <span>One button.</span></h1>
+    <p>Metrodora is an <span class="nb">AI-native</span> EMR built individually for each private practice. It automates the practice’s workflow from the first booking to the books.</p>
+    <p class="go"><a class="btn" href="https://metrodora.ai/book">Book a call</a> <a class="more" href="#services">View our services</a></p>
+  </div>
+</section>
+
+<section class="wrap figures" aria-label="At a glance">
+  <dl>
+    <div><dt>10–20 hours</dt><dd>saved each week</dd></div>
+    <div><dt>2–4 weeks</dt><dd>to go live</dd></div>
+    <div><dt>Unlimited</dt><dd>front-desk users</dd></div>
+    <div><dt>24/7</dt><dd>support after launch</dd></div>
+  </dl>
+  <p class="trust">We sign a Business Associate Agreement with every practice. Data is encrypted in transit and at rest. No practice data is used to train an AI model. <a href="#security">Read about security</a></p>
+</section>
+
+<section class="wrap fit" aria-label="Specialties">
+  <div class="who">
+    <h3>Designed for private practices and clinics, including</h3>
+    <div class="clip"><ul>
+      <li>Plastic surgery</li><li>Dermatology</li><li>Concierge medicine</li><li>Podiatry and orthopedics</li><li>Cardiology</li><li>Fertility and IVF</li><li>Functional medicine</li><li>Physical therapy and chiropractic</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="wrap team" aria-labelledby="team-h">
+  <h2 id="team-h">Our team comes from</h2>
+  <ul>
+    <li><img src="team/palantir.png" alt="Palantir" loading="lazy"></li>
+    <li><img src="team/goldmansachs.svg" alt="Goldman Sachs" loading="lazy"></li>
+    <li><img src="team/thirdpoint.svg" alt="Third Point" loading="lazy"></li>
+    <li><img src="team/bankofamerica.png" alt="Bank of America" loading="lazy"></li>
+    <li><img src="team/ibm.svg" alt="IBM" loading="lazy"></li>
+    <li><img src="team/ramp.svg" alt="Ramp" loading="lazy"></li>
+    <li><img src="team/evercore.svg" alt="Evercore" loading="lazy"></li>
+    <li><img src="team/point72.svg" alt="Point72" loading="lazy"></li>
+  </ul>
+  <ul>
+    <li><img src="team/brown.png" alt="Brown University" loading="lazy"></li>
+    <li><img src="team/mit.svg" alt="MIT" loading="lazy"></li>
+    <li><img src="team/harvard.png" alt="Harvard University" loading="lazy"></li>
+    <li><img src="team/cornell.svg" alt="Cornell University" loading="lazy"></li>
+    <li><img src="team/penn-wordmark.png" alt="University of Pennsylvania" loading="lazy"></li>
+  </ul>
+</section>
+
+<section class="wrap split problem" aria-labelledby="problem-h">
+  <div>
+    <h2 id="problem-h">Where private practices lose time and revenue.</h2>
+    <dl class="rows">
+      <div><dt>Generic EMRs</dt><dd>Built for every specialty, so the practice has to adapt to the software.</dd></div>
+      <div><dt>Manual work</dt><dd>Staff lose hours each week to charting, scheduling, billing and duplicate data entry. Notes are finished at home.</dd></div>
+      <div><dt>Disconnected tools</dt><dd>The chart, calendar, payments, books and payroll sit in separate systems.</dd></div>
+      <div><dt>Migration</dt><dd>The difficulty of changing systems keeps practices locked into their current software.</dd></div>
+      <div><dt>Card fees</dt><dd>Credit card processing costs reduce practice revenue.</dd></div>
+    </dl>
+  </div>
+  <img class="atlas" src="art/atlas.webp" width="900" height="1617" loading="lazy" alt="Atlas, drawn in garnet circuit dots, kneeling under a stack of patient charts">
+</section>
+
+<section class="wrap" id="services" aria-labelledby="journey-h">
+  <h2 id="journey-h">One patient, from the first booking to the books.</h2>
+  <p class="lede">Follow a single visit through the system. Dotted lines mark what the AI has drafted. Solid lines mark what your team has approved.</p>
+  <p class="aside">Simplified illustrations with a fictional patient.</p>
+  <ol class="journey">
+    <li><div class="tell"><h3>Booking</h3><p>The patient requests a visit online. Your staff confirms it.</p></div>
+      <div class="card" aria-hidden="true"><p class="cap">Online booking</p><p class="name">Elena Marsh</p><p>Consultation, 45 minutes</p><p>Thursday, 10:30 AM</p><p class="do"><span data-before="Awaiting your staff">Confirmed by your staff</span><b class="press" data-before="Confirm">Confirmed</b></p></div></li>
+    <li><div class="tell"><h3>Intake</h3><p>The patient completes intake and signs consents in the portal.</p></div>
+      <div class="card" aria-hidden="true"><p class="cap">Patient portal</p><p class="row"><span>Intake form</span><em>Complete</em></p><p class="row"><span>Consent form</span><em>Signed</em></p><svg class="sign" viewBox="0 0 190 46" fill="none"><path d="M6 33C18 8 30 2 31 11c1 10-15 25-12 27 4 2 14-18 21-17 5 1-5 14 0 14 6 0 9-12 14-11 4 1-3 10 2 10 6 0 10-19 18-27 5-5 9-3 6 3-5 10-16 21-12 24 5 3 14-15 21-14 5 1-4 12 1 13 6 1 10-11 16-10 4 1-2 9 3 9 8 0 22-9 44-12"/></svg><p class="do"><span data-before="In progress">Received from the patient</span></p></div></li>
+    <li><div class="tell"><h3>Consultation</h3><p>Echo, our AI scribe, drafts the note. You review it field by field, then sign.</p></div>
+      <div class="card" aria-hidden="true"><p class="cap">Draft note</p><p class="wave"><i style="--h:3"></i><i style="--h:5"></i><i style="--h:9"></i><i style="--h:14"></i><i style="--h:8"></i><i style="--h:12"></i><i style="--h:19"></i><i style="--h:24"></i><i style="--h:15"></i><i style="--h:10"></i><i style="--h:17"></i><i style="--h:26"></i><i style="--h:20"></i><i style="--h:12"></i><i style="--h:7"></i><i style="--h:11"></i><i style="--h:18"></i><i style="--h:22"></i><i style="--h:13"></i><i style="--h:8"></i><i style="--h:5"></i><i style="--h:9"></i><i style="--h:14"></i><i style="--h:7"></i><i style="--h:4"></i></p><p class="line"><span>History</span><i class="ln" style="--w:92%"></i></p><p class="line"><span>Examination</span><i class="ln" style="--w:74%"></i></p><p class="line"><span>Plan</span><i class="ln" style="--w:84%"></i></p><p class="do"><span data-before="Awaiting your signature">Signed by you</span><b class="press" data-before="Sign">Signed</b></p></div></li>
+    <li><div class="tell"><h3>Quote</h3><p>The AI assistant drafts the price quote. You review it and approve it with one click.</p></div>
+      <div class="card" aria-hidden="true"><p class="cap">Price quote</p><p class="line"><span>Procedure</span><i class="ln" style="--w:88%"></i></p><p class="line"><span>Facility</span><i class="ln" style="--w:62%"></i></p><p class="line"><span>Total</span><i class="ln" style="--w:78%"></i></p><p class="do"><span data-before="Awaiting your approval">Approved by you</span><b class="press" data-before="Approve">Approved</b></p></div></li>
+    <li><div class="tell"><h3>Payment</h3><p>Your staff takes the payment in the same system.</p></div>
+      <div class="card" aria-hidden="true"><p class="cap">Card payment</p><p class="row"><span>Method</span><em>Card on file</em></p><p class="row"><span>Posts to</span><em>Your books</em></p><p class="do"><span data-before="Ready to charge">Charged by your staff</span><b class="press" data-before="Charge">Charged</b></p></div></li>
+    <li><div class="tell"><h3>Follow-up</h3><p>The AI assistant drafts the message. You read it and press send.</p></div>
+      <div class="card" aria-hidden="true"><p class="cap">Email draft</p><p class="row"><span>To</span><em>Elena Marsh</em></p><p class="row"><span>Subject</span><em>After your visit</em></p><p class="line wide"><i class="ln" style="--w:96%"></i><i class="ln" style="--w:88%"></i><i class="ln" style="--w:52%"></i></p><p class="do"><span data-before="Ready to send">Sent by you</span><b class="press" data-before="Send">Sent</b></p></div></li>
+    <li><div class="tell"><h3>Books</h3><p>The payment posts to your books and reconciles automatically.</p></div>
+      <div class="card" aria-hidden="true"><p class="cap">Ledger</p><p class="row"><span>Card payment</span><em>Posted</em></p><p class="row"><span>Deposit</span><em>Matched</em></p><p class="do"><span data-before="Posting">Reconciled</span></p></div></li>
+  </ol>
+</section>
+
+<section class="wrap" id="included" aria-labelledby="services-h">
+  <h2 id="services-h">The entire practice workflow in one system.</h2>
+  <div class="quad">
+    <article>
+      <img src="art/visit.svg" width="600" height="560" loading="lazy" alt="Sound waves turning into the lines of a signed scroll">
+      <h3>Clinical care</h3>
+      <dl class="rows">
+        <div><dt>Consultations</dt><dd>Echo, our AI scribe, turns the consultation into a structured note for your review and signature.</dd></div>
+        <div><dt>Patient chart</dt><dd>Notes, clinical photos and documents in one record.</dd></div>
+        <div><dt>Video visits</dt><dd>See patients by video. Echo drafts those notes as well.</dd></div>
+        <div><dt>Prescriptions</dt><dd>Drafted for your review.</dd></div>
+        <div><dt>Booking sheets</dt><dd>Prepared and filed with one button.</dd></div>
+      </dl>
+    </article>
+    <article>
+      <img src="art/day.svg" width="600" height="560" loading="lazy" alt="A sundial, with the sun crossing a dotted arc above it">
+      <h3>Daily operations</h3>
+      <dl class="rows">
+        <div><dt>Scheduling</dt><dd>A calendar built around your visit types and their actual durations.</dd></div>
+        <div><dt>Patient board</dt><dd>Follow every patient from consultation to <span class="nb">post-op</span> on one board.</dd></div>
+        <div><dt>Messaging</dt><dd>Patient email in one inbox, with templates in your own wording.</dd></div>
+        <div><dt>AI assistant</dt><dd>Drafts <span class="nb">follow-ups,</span> price quotes and record updates. You approve each change with one click.</dd></div>
+      </dl>
+    </article>
+    <article>
+      <img src="art/money.svg" width="600" height="560" loading="lazy" alt="Stacks of coins, with a dotted garnet coin settling on the tallest">
+      <h3>Payments and accounting</h3>
+      <dl class="rows">
+        <div><dt>Payments</dt><dd>Ten payment methods, from the front desk to your online store. <a href="#payments">View payments</a></dd></div>
+        <div><dt>Accounting</dt><dd>Payments post to your books and reconcile automatically.</dd></div>
+        <div><dt>Insurance</dt><dd>Eligibility checks and claims, built from the visit, for practices that bill insurance.</dd></div>
+        <div><dt>Back office</dt><dd>Inventory, payroll and sales tax in the same system.</dd></div>
+        <div><dt>Analytics</dt><dd>Review your figures on the dashboards or ask the AI assistant. Both draw on the same data.</dd></div>
+      </dl>
+    </article>
+    <article>
+      <img src="art/patient.svg" width="600" height="560" loading="lazy" alt="A stone archway, with dotted arches receding to a single point">
+      <h3>Patients and records</h3>
+      <dl class="rows">
+        <div><dt>Patient portal</dt><dd>Patients request visits, complete intake forms, sign consents, send messages, view documents and pay in one place. Your staff confirms each visit request.</dd></div>
+        <div><dt>Forms library</dt><dd>Start with our consents, forms and handouts, and replace any of them with your own.</dd></div>
+        <div><dt>Data export</dt><dd>Your practice owns its data. Export records for one patient or the whole practice at any time.</dd></div>
+      </dl>
+    </article>
+  </div>
+</section>
+
+<section class="wrap split cherubs" aria-labelledby="cherubs-h">
+  <img src="art/cherubim.webp" width="1100" height="675" loading="lazy" alt="Two cherubs on a ledge, one in headphones, one a friendly dotted robot with geometric wings">
+  <div>
+    <h2 id="cherubs-h">Our AI assistants are called Cherubs.</h2>
+    <dl class="rows">
+      <div><dt>Listen</dt><dd>Cherubs listen to any meeting you choose and organize the notes and action items in your writing style.</dd></div>
+      <div><dt>Draft</dt><dd>They prepare booking sheets, patient <span class="nb">follow-ups,</span> and consultation, <span class="nb">pre-op</span> and <span class="nb">post-op</span> notes.</dd></div>
+      <div><dt>Adapt</dt><dd>The system they work in is built with your services, visit types, forms and wording, and it changes as your practice does.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="garnet" id="approve" aria-labelledby="approve-h">
+  <div class="wrap split">
+    <div>
+      <h2 id="approve-h">Nothing the AI drafts is sent, filed or signed without your approval.</h2>
+      <p>The AI prepares the work and a member of your practice approves it. No AI draft is sent to a patient automatically.</p>
+      <p class="hint">Sample approvals. Select a button to try one.</p>
+    </div>
+    <ul class="ask" role="list" aria-label="Sample approvals">
+      <li><p><b>Consultation note</b><small>Awaiting your signature</small></p><button type="button" data-done="Signed" data-said="Signed by you">Sign</button></li>
+      <li><p><b>Follow-up email</b><small>Ready to send</small></p><button type="button" data-done="Sent" data-said="Sent by you">Send</button></li>
+      <li><p><b>Price quote</b><small>Awaiting your approval</small></p><button type="button" data-done="Approved" data-said="Approved by you">Approve</button></li>
+      <li><p><b>Booking sheet</b><small>Ready to file</small></p><button type="button" data-done="Filed" data-said="Filed by you">File</button></li>
+    </ul>
+    <p class="vh" role="status"></p>
+  </div>
+</section>
+
+<section class="wrap" id="made" aria-labelledby="made-h">
+  <div class="split made">
+    <div>
+      <h2 id="made-h">One core system, configured for each practice.</h2>
+      <p class="lede">The core system is already in operation. We build your services, forms and wording into it, and the system changes as your practice does.</p>
+      <dl class="rows">
+        <div><dt>The Core</dt><dd>Common to every practice: the chart, calendar, consents, scribe and security.</dd></div>
+        <div><dt>Your configuration</dt><dd>Specific to your practice: services, pricing, visit types, patient workflow, forms and wording.</dd></div>
+        <div><dt>The Loop</dt><dd>Request a change and track it in the app until it is live.</dd></div>
+      </dl>
+    </div>
+    <div class="orbit">
+      <picture><source media="(prefers-reduced-motion: reduce)" srcset="art/core-still.svg"><img src="art/core.svg" width="640" height="560" loading="lazy" alt="A sphere, the Core, circled by two rings: your configuration, and the Loop"></picture>
+      <span style="left:9%;top:16.5%" aria-hidden="true">The Loop</span><span style="left:69.5%;top:60%" aria-hidden="true">The Core</span><span style="left:3%;top:69%" aria-hidden="true">Your configuration</span>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="start" aria-labelledby="start-h">
+  <h2 id="start-h">Live in two to four weeks.</h2>
+  <p class="lede">No IT project, consultant or server is required.</p>
+  <ol class="steps">
+    <li><h3>Introductory call</h3><p>Meet our founder and one of our engineers.</p></li>
+    <li><h3>Practice mapping</h3><p>An engineer learns how your practice runs.</p></li>
+    <li><h3>System build</h3><p>We build in your services, visit types, forms and wording.</p></li>
+    <li><h3>Records migration</h3><p>Completed overnight. Each record is approved before it enters a chart.</p></li>
+    <li><h3>Go-live</h3><p>We continue to offer 24/7 support after launch.</p></li>
+  </ol>
+</section>
+
+<section class="garnet" id="security" aria-labelledby="security-h">
+  <div class="wrap split secure">
+    <div>
+      <h2 id="security-h">Security and patient privacy.</h2>
+      <figure><img src="art/seal.svg" width="560" height="560" loading="lazy" alt="A round seal bearing the letter M"><figcaption>Access to health records is logged, and each log is kept for at least 12 months.</figcaption></figure>
+    </div>
+    <dl class="rows">
+      <div><dt>Tamper-evident audit trail</dt><dd>Each entry is chained to the one before it, and entries can only be added.</dd></div>
+      <div><dt>HIPAA compliance</dt><dd>We sign a Business Associate Agreement with every practice. Every vendor that handles patient health information for us signs one before <span class="nb">it receives any.</span></dd></div>
+      <div><dt>Encryption</dt><dd>Data is encrypted in transit and at rest, in both the database and file storage.</dd></div>
+      <div><dt>Data separation</dt><dd>Each practice’s records are isolated within the database itself.</dd></div>
+      <div><dt>Private AI</dt><dd>Our AI runs inside our Amazon Web Services environment. Practice data is not shared with the company that makes the AI model, and none of it is used to train a model.</dd></div>
+      <div><dt>US data storage</dt><dd>Patient records are stored in the United States on Amazon Web Services.</dd></div>
+      <div><dt>No tracking</dt><dd>Patient pages have no analytics tags, advertising pixels or screen recorders.</dd></div>
+      <div><dt>Access control</dt><dd>Administrative and remote access requires <span class="nb">multi-factor</span> authentication. Permissions are set by role.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="wrap" id="payments" aria-labelledby="payments-h">
+  <div class="split pay">
+    <div>
+      <h2 id="payments-h">Integrated, <span class="nb">low-cost</span> payment processing.</h2>
+      <p class="lede">Payment processing is built into Metrodora, in the same system as the chart and the books.</p>
+      <dl class="rows">
+        <div><dt>In person</dt><dd>Your staff takes payment at the front desk.</dd></div>
+        <div><dt>Online</dt><dd>Patients can pay through the portal or in your online store.</dd></div>
+        <div><dt>Patient privacy</dt><dd>Our payment processor receives no clinical information.</dd></div>
+      </dl>
+      <p class="go"><a class="btn" href="https://app.metrodora.ai/apply">Apply for payment processing</a></p>
+    </div>
+    <img src="art/cherub-money.webp" width="900" height="832" loading="lazy" alt="A cherub flying with garnet dollars and coins">
+  </div>
+  <h3 class="ways-h">Payment methods</h3>
+  <ul class="ways">
+    <li>Point of sale</li><li>Keyed entry</li><li>Card on file</li><li>Invoices</li><li>ACH</li><li>Checks</li><li>Wires</li><li>Cash</li><li>Packages</li><li>Online store orders</li>
+  </ul>
+</section>
+
+<section class="wrap" id="pricing" aria-labelledby="pricing-h">
+  <h2 id="pricing-h">Pricing is available on request.</h2>
+  <p class="lede">Front-desk users are unlimited. Ask us about pricing on your introductory call.</p>
+</section>
+
+<section class="wrap split faq" id="questions" aria-labelledby="faq-h">
+  <h2 id="faq-h">Questions from practice owners.</h2>
+  <div class="qa">
+    <details><summary>What happens to our existing records?</summary><p>We migrate them overnight. Each record is approved before it enters a chart.</p></details>
+    <details><summary>How long does it take to go live?</summary><p>Two to four weeks. You do not need an IT project, a consultant or a server.</p></details>
+    <details><summary>Can the AI act without our approval?</summary><p>No. The AI drafts and a member of your practice approves. Nothing it drafts is sent to a patient automatically.</p></details>
+    <details><summary>Is our patient data used to train AI?</summary><p>No. Neither Metrodora nor Amazon Web Services, which runs the AI for us, uses your patient data to train a model. Our <a href="https://metrodora.ai/privacy">privacy policy</a> sets out the details.</p></details>
+    <details><summary>Is Metrodora HIPAA compliant?</summary><p>Yes. Our safeguards are designed to meet the HIPAA Security Rule. We sign a Business Associate Agreement with every practice, and every vendor that handles patient health information for us signs one before it receives any.</p></details>
+    <details><summary>Who owns our data?</summary><p>Your practice does. You can export records for one patient or the whole practice at any time.</p></details>
+    <details><summary>Will Metrodora suit our specialty?</summary><p>We build your services, visit types, forms and wording into the system. It is designed for private practices and clinics across many specialties.</p></details>
+    <details><summary>What support do we receive after launch?</summary><p>Support is available 24/7. You can also request changes and track each one in the app until it is live.</p></details>
+  </div>
+</section>
+
+<section class="wrap last" aria-labelledby="last-h">
+  <h2 id="last-h">Start with an introductory call.</h2>
+  <p class="lede">Meet our founder and one of our engineers, show us how your practice runs, and ask about pricing.</p>
+  <p class="go"><a class="btn" href="https://metrodora.ai/book">Book a call</a> <a class="more" href="mailto:support@metrodora.ai">support@metrodora.ai</a></p>
+</section>
+
+</main>
+
+<footer>
+  <div class="foot">
+    <p>Unofficial draft. Official site: <a href="https://metrodora.ai">metrodora.ai</a></p>
+    <ul>
+      <li><a href="https://metrodora.ai/careers">Careers</a></li>
+      <li><a href="https://metrodora.ai/terms">Terms</a></li>
+      <li><a href="https://metrodora.ai/privacy">Privacy</a></li>
+      <li><a href="https://support.google.com/adspolicy/answer/9457109">Ad disclosure</a></li>
+    </ul>
+  </div>
+  <img src="art/landscape.webp" width="1280" height="389" loading="lazy" alt="">
+</footer>
+
+<p class="draft">Unofficial draft</p>
+
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="team-ink" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 .102 0 0 0 0 .098 0 0 0 0 .09 0 0 0 1 0"/></filter></svg>
+<script src="site.js" onerror="document.documentElement.classList.remove('js')"></script>
+<script type="module" src="motion.js"></script>
+</body>
+</html>
